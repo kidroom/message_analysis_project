@@ -1,0 +1,12 @@
+APScheduler==3.11.0
+Flask==3.1.2
+jieba==0.42.1
+joblib==1.4.2
+lightgbm==4.6.0
+mysql_connector_repackaged==0.3.1
+numpy==2.3.3
+openai==1.108.1
+pandas==2.3.2
+python-decouple==3.8
+scikit_learn==1.7.2
+tenacity==9.1.2
